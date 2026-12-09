@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Bible Charades MVC:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Bible_Charades_MVC_jar</output-path>
+    <root id="archive" name="Bible Charades MVC.jar">
+      <element id="module-output" name="Bible Charades MVC" />
+    </root>
+  </artifact>
+</component>
